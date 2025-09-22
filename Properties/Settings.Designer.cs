@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace donation_platform.Properties
+namespace MainUi.Properties
 {
 
 

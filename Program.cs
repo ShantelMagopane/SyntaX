@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace donation_platform
+namespace MainUi
 {
     internal static class Program
     {
@@ -16,7 +16,7 @@ namespace donation_platform
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Login());
+            Application.Run(new dashboard());
         }
     }
 }

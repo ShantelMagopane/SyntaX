@@ -61,10 +61,10 @@
             this.email_txtBx1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(230)))), ((int)(((byte)(231)))), ((int)(((byte)(233)))));
             this.email_txtBx1.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.email_txtBx1.Font = new System.Drawing.Font("MS UI Gothic", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.email_txtBx1.Location = new System.Drawing.Point(12, 112);
+            this.email_txtBx1.Location = new System.Drawing.Point(95, 110);
             this.email_txtBx1.Multiline = true;
             this.email_txtBx1.Name = "email_txtBx1";
-            this.email_txtBx1.Size = new System.Drawing.Size(421, 28);
+            this.email_txtBx1.Size = new System.Drawing.Size(280, 28);
             this.email_txtBx1.TabIndex = 30;
             this.email_txtBx1.TextChanged += new System.EventHandler(this.email_txtBx1_TextChanged);
             // 
