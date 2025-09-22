@@ -1,0 +1,13 @@
+C:\Users\darre\source\repos\MainUi\obj\Debug\MainUi.csproj.AssemblyReference.cache
+C:\Users\darre\source\repos\MainUi\obj\Debug\MainUi.dashboard.resources
+C:\Users\darre\source\repos\MainUi\obj\Debug\MainUi.Money_Category_selection.resources
+C:\Users\darre\source\repos\MainUi\obj\Debug\MainUi.Properties.Resources.resources
+C:\Users\darre\source\repos\MainUi\obj\Debug\MainUi.Volunteer_program.resources
+C:\Users\darre\source\repos\MainUi\obj\Debug\MainUi.csproj.GenerateResource.cache
+C:\Users\darre\source\repos\MainUi\obj\Debug\MainUi.csproj.CoreCompileInputs.cache
+C:\Users\darre\source\repos\MainUi\bin\Debug\MainUi.exe.config
+C:\Users\darre\source\repos\MainUi\bin\Debug\MainUi.exe
+C:\Users\darre\source\repos\MainUi\bin\Debug\MainUi.pdb
+C:\Users\darre\source\repos\MainUi\obj\Debug\MainUi.exe
+C:\Users\darre\source\repos\MainUi\obj\Debug\MainUi.pdb
+C:\Users\darre\source\repos\MainUi\obj\Debug\MainUi.exe.config
