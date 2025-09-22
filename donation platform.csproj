@@ -89,6 +89,12 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="charity.cs" />
+    <Compile Include="Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dashboard.Designer.cs">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </Compile>
     <Compile Include="ForgotPassword.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -133,6 +139,15 @@
     <Compile Include="verifyCode.Designer.cs">
       <DependentUpon>verifyCode.cs</DependentUpon>
     </Compile>
+    <Compile Include="Volunteer_program.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Volunteer_program.Designer.cs">
+      <DependentUpon>Volunteer_program.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Dashboard.resx">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ForgotPassword.resx" />
     <EmbeddedResource Include="Login.resx">
       <DependentUpon>Login.cs</DependentUpon>
@@ -158,6 +173,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="verifyCode.resx">
       <DependentUpon>verifyCode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Volunteer_program.resx">
+      <DependentUpon>Volunteer_program.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
